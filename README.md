@@ -1,6 +1,6 @@
 # DSH 实例管理器
 
-极致轻量和便携的Windows x64 单文件dsh管理工具，用于安装、启动和整理多个 DeepSeek Harness Web 实例。本工具是独立管理器，并非官方客户端。
+极致轻量和便携的Windows x64 单文件dsh管理工具，用于安装、启动和整理多个 DeepSeek Harness Web 实例(CLI)。本工具是独立管理器，并非官方客户端。
 
 ## 从旧版升级
 
